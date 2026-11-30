@@ -67,6 +67,7 @@
         display: inline-block; padding: 7px 16px; border-radius: 6px;
         background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600;
       }
+      .soon { padding: 7px 16px; border-radius: 6px; border: 1px dashed var(--moss); color: var(--moss); font-weight: 600; }
       .play:hover { background: var(--moss); }
 
       .screen {
@@ -171,9 +172,9 @@
     <script src="data.js"></script>
     <script>
       const UI = {
-        ar: { apps: "التطبيقات", channel: "على يوتيوب", next: "قيد التحضير", contact: "للتواصل", play: "حمّل من Google Play", privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", watch: "شاهد القناة على يوتيوب" },
-        en: { apps: "Apps", channel: "On YouTube", next: "In the works", contact: "Get in touch", play: "Get it on Google Play", privacy: "Privacy policy", terms: "Terms of use", watch: "Watch the channel on YouTube" },
-        fr: { apps: "Applications", channel: "Sur YouTube", next: "En préparation", contact: "Me contacter", play: "Disponible sur Google Play", privacy: "Confidentialité", terms: "Conditions d'utilisation", watch: "Voir la chaîne sur YouTube" },
+        ar: { apps: "التطبيقات", channel: "على يوتيوب", next: "قيد التحضير", contact: "للتواصل", play: "حمّل من Google Play", soon: "قريباً على Google Play", privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", watch: "شاهد القناة على يوتيوب" },
+        en: { apps: "Apps", channel: "On YouTube", next: "In the works", contact: "Get in touch", play: "Get it on Google Play", soon: "Coming soon to Google Play", privacy: "Privacy policy", terms: "Terms of use", watch: "Watch the channel on YouTube" },
+        fr: { apps: "Applications", channel: "Sur YouTube", next: "En préparation", contact: "Me contacter", play: "Disponible sur Google Play", soon: "Bientôt sur Google Play", privacy: "Confidentialité", terms: "Conditions d'utilisation", watch: "Voir la chaîne sur YouTube" },
       };
       // تنبيه بلغة الصفحة إذا اختلفت عن لغة الزائر
       const IN_LANG = {
@@ -234,7 +235,7 @@
               <h3>${esc(L(a.name))}</h3>
               <p>${esc(L(a.desc))}</p>
               <div class="acts">
-                ${a.play ? `<a class="play" href="${esc(a.play)}" target="_blank" rel="noopener">${t.play}</a>` : ""}
+                ${a.play ? `<a class="play" href="${esc(a.play)}" target="_blank" rel="noopener">${t.play}</a>` : `<span class="soon">${t.soon}</span>`}
                 ${a.privacy ? `<a href="${esc(a.privacy)}">${t.privacy}${note}</a>` : ""}
                 ${a.terms ? `<a href="${esc(a.terms)}">${t.terms}${note}</a>` : ""}
               </div>

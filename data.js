@@ -69,6 +69,18 @@ const APPS = [
     privacy: "privacy-quranwarsh.html",
     terms: "",
   },
+  {
+    name: { ar: "الصلاة دائما", en: "Salat Daiman", fr: "Salat Daiman" },
+    desc: {
+      ar: "مواقيت الصلاة واتجاه القبلة والأذان في وقته، مع الأذكار ووضع الخشوع. مجاني وبلا إعلانات، صدقةً جارية.",
+      en: "Prayer times, qibla direction and the adhan on time, with adhkar and a Khushu mode. Free and ad-free, as an ongoing charity.",
+      fr: "Horaires de prière, direction de la qibla et adhan à l'heure, avec les adhkar et un mode Khouchou. Gratuite et sans publicité, en aumône continue.",
+    },
+    icon: "images/salatdaiman-icon.png",
+    play: "", // ضع رابط Google Play هنا عند النشر
+    privacy: "privacy-salatdaiman.html",
+    terms: "",
+  },
 ];
 
 const CHANNELS = [
