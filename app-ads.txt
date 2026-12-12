@@ -2513,3 +2513,4 @@ trustedstack.com, TS677PGY3, RESELLER
 152media.info, 152M491, RESELLER
 adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
 axonix.com, 59204, RESELLER
+facebook.com, 1851011776225464, DIRECT, c3e20eee3f780d68
